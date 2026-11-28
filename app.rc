@@ -1,0 +1,33 @@
+// LightCraft Launcher - Windows version resource
+// Keep this file ASCII-only so windres produces correct strings on every code page.
+// Icon and crash sound are compiled into the executable as resources.
+
+1 ICON "launcher.ico"
+2 WAVE "assets\\tnt_explode.wav"
+
+1 VERSIONINFO
+FILEVERSION     5,1,0,0
+PRODUCTVERSION  5,1,0,0
+FILEOS          0x40004
+FILETYPE        0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "LightCraft"
+            VALUE "FileDescription", "LightCraft Launcher - Minecraft Java Edition"
+            VALUE "FileVersion", "5.1.0"
+            VALUE "InternalName", "LightCraftLauncher"
+            VALUE "LegalCopyright", "Copyright (C) 2026 LightCraft. Minecraft is a trademark of Mojang Studios."
+            VALUE "OriginalFilename", "LightCraftLauncher.exe"
+            VALUE "ProductName", "LightCraft Launcher"
+            VALUE "ProductVersion", "5.1.0"
+            VALUE "Comments", "Public release build"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

@@ -1,0 +1,31 @@
+使用编译器: D:\Dev-Cpp\MinGW64\bin\g++.exe
+g++.exe (tdm64-1) 4.9.2
+Copyright (C) 2014 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+'rc' is not recognized as an internal or external command,
+operable program or batch file.
+C++ 标准: -std=gnu++14
+[警告] 未找到 windres.exe，跳过资源编译
+正在编译...
+C:\Users\gra20\Desktop\222\src\minecraft.cpp: In function 'std::wstring ReadSmallText(const fs::path&, size_t)':
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1437:33: warning: invalid conversion from 'const void*' to 'void*' [-fpermissive]
+     size_t got = fread(buf.data(), 1, sz, f);
+                                 ^
+In file included from D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/locale.h:12:0,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/clocale:42,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/x86_64-w64-mingw32/bits/c++locale.h:41,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/bits/localefwd.h:40,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/string:43,
+                 from C:\Users\gra20\Desktop\222\src\common.h:11,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.h:2,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.cpp:1:
+D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/stdio.h:454:18: note: initializing argument 1 of 'size_t fread(void*, size_t, size_t, FILE*)'
+   size_t __cdecl fread(void * __restrict__ _DstBuf,size_t _ElementSize,size_t _Count,FILE * __restrict__ _File);
+                  ^
+'xec-charset' is not recognized as an internal or external command,
+operable program or batch file.
+
+[编译失败]
+Press any key to continue . . . 

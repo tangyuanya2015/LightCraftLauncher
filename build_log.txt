@@ -1,0 +1,80 @@
+使用编译器: D:\Dev-Cpp\MinGW64\bin\g++.exe
+g++.exe (tdm64-1) 4.9.2
+Copyright (C) 2014 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+'rc' is not recognized as an internal or external command,
+operable program or batch file.
+C++ 标准: -std=gnu++14
+正在编译图标资源...
+'""' is not recognized as an internal or external command,
+operable program or batch file.
+[警告] 图标资源编译失败，继续无图标编译
+正在编译...
+C:\Users\gra20\Desktop\222\src\minecraft.cpp: In function 'std::wstring ReadSmallText(const fs::path&, size_t)':
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1437:33: warning: invalid conversion from 'const void*' to 'void*' [-fpermissive]
+     size_t got = fread(buf.data(), 1, sz, f);
+                                 ^
+In file included from D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/locale.h:12:0,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/clocale:42,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/x86_64-w64-mingw32/bits/c++locale.h:41,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/bits/localefwd.h:40,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/string:43,
+                 from C:\Users\gra20\Desktop\222\src\common.h:11,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.h:2,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.cpp:1:
+D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/stdio.h:454:18: note: initializing argument 1 of 'size_t fread(void*, size_t, size_t, FILE*)'
+   size_t __cdecl fread(void * __restrict__ _DstBuf,size_t _ElementSize,size_t _Count,FILE * __restrict__ _File);
+                  ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp: In function 'std::wstring AnalyzeCrash(const fs::path&)':
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1483:30: error: ambiguous overload for 'operator/' (operand types are 'const fs::path' and 'const char [14]')
+     fs::path crDir = gameDir / "crash-reports";
+                              ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1483:30: note: candidates are:
+In file included from C:\Users\gra20\Desktop\222\src\common.h:45:0,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.h:2,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.cpp:1:
+C:\Users\gra20\Desktop\222\src\fscompat.h:123:10: note: fs::path fs::path::operator/(const fs::path&) const
+     path operator/(const path& r) const { return join(r.s_); }
+          ^
+C:\Users\gra20\Desktop\222\src\fscompat.h:126:10: note: fs::path fs::path::operator/(const string&) const
+     path operator/(const std::string& r) const { return join(fscompat_detail::U8ToW(r)); }
+          ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1486:10: error: 'std::filesystem' has not been declared
+     std::filesystem::file_time_type latestTime;
+          ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1493:27: error: 'const class fs::directory_entry' has no member named 'last_write_time'
+             auto mt = it->last_write_time(ec);
+                           ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1495:36: error: 'latestTime' was not declared in this scope
+             if (!hasLatest || mt > latestTime) { latest = it->path(); latestTime = mt; hasLatest = true; }
+                                    ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1508:50: error: ambiguous overload for 'operator/' (operand types are 'const fs::path' and 'const char [5]')
+         std::wstring log = ReadSmallText(gameDir / "logs" / "latest.log", 512 * 1024);
+                                                  ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1508:50: note: candidates are:
+In file included from C:\Users\gra20\Desktop\222\src\common.h:45:0,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.h:2,
+                 from C:\Users\gra20\Desktop\222\src\minecraft.cpp:1:
+C:\Users\gra20\Desktop\222\src\fscompat.h:123:10: note: fs::path fs::path::operator/(const fs::path&) const
+     path operator/(const path& r) const { return join(r.s_); }
+          ^
+C:\Users\gra20\Desktop\222\src\fscompat.h:126:10: note: fs::path fs::path::operator/(const string&) const
+     path operator/(const std::string& r) const { return join(fscompat_detail::U8ToW(r)); }
+          ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp: In function 'void GameExitWatcher(HANDLE, fs::path)':
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1526:102: error: cannot convert 'LPSTR {aka char*}' to 'LPCWSTR {aka const wchar_t*}' for argument '1' to 'WINBOOL PlaySoundW(LPCWSTR, HMODULE, DWORD)'
+     PlaySoundW(MAKEINTRESOURCE(2), GetModuleHandle(nullptr), SND_ASYNC | SND_RESOURCE | SND_NODEFAULT);
+                                                                                                      ^
+C:\Users\gra20\Desktop\222\src\minecraft.cpp: In lambda function:
+C:\Users\gra20\Desktop\222\src\minecraft.cpp:1536:93: error: invalid initialization of reference of type 'const std::vector<Dialog::Btn>&' from expression of type '<brace-enclosed initializer list>'
+         Dialog::Show(title, body, { { L"\u77e5\u9053\u4e86", Dialog::BtnKind::Primary, 0 } });
+                                                                                             ^
+In file included from C:\Users\gra20\Desktop\222\src\minecraft.cpp:6:0:
+C:\Users\gra20\Desktop\222\src\ui.h:274:6: note: in passing argument 3 of 'void Dialog::Show(const wstring&, const wstring&, const std::vector<Dialog::Btn>&, const std::function<void(int)>&, int)'
+ void Show(const std::wstring& title, const std::wstring& body,
+      ^
+
+[编译失败]
+Press any key to continue . . . 

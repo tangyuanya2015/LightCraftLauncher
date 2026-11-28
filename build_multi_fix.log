@@ -1,0 +1,15 @@
+src/minecraft.cpp: In function 'std::wstring ReadSmallText(const fs::path&, size_t)':
+src/minecraft.cpp:1437:33: warning: invalid conversion from 'const void*' to 'void*' [-fpermissive]
+     size_t got = fread(buf.data(), 1, sz, f);
+                                 ^
+In file included from D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/locale.h:12:0,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/clocale:42,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/x86_64-w64-mingw32/bits/c++locale.h:41,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/bits/localefwd.h:40,
+                 from D:/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++/string:43,
+                 from src/common.h:11,
+                 from src/minecraft.h:2,
+                 from src/minecraft.cpp:1:
+D:/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include/stdio.h:454:18: note: initializing argument 1 of 'size_t fread(void*, size_t, size_t, FILE*)'
+   size_t __cdecl fread(void * __restrict__ _DstBuf,size_t _ElementSize,size_t _Count,FILE * __restrict__ _File);
+                  ^
