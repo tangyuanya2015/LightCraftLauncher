@@ -1,0 +1,2 @@
+# LightCraftLauncher
+LightCraftLauncher开源仓库
